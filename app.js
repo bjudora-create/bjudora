@@ -72,7 +72,7 @@ function bespoke(){
  root.innerHTML=tabs(false)+customBox+'<div class="options"><h2>Vad vill du fira?</h2><p>Välj ett tillfälle för att förbereda ditt meddelande till oss på Instagram eller TikTok.</p>'+['Förlovning','Save the date','Dop','Graviditetsbesked','Eid & iftar','Företagsevent','Releasefest','Årsdag','Annat tillfälle'].map(x=>'<button class="cta" data-ask="'+x+'">'+x+'</button>').join(' ')+'</div>';scrollTo(0,0)
 }
 
-function tabs(w){return '<header><img src="assets/logo.png" alt="Bjudora">'+nav()+'<div class="tailor">Vi skapar också helt egna designer.<button class="ask" data-ask>Fråga om skräddarsytt ›</button></div></header>'}
+function tabs(w){return '<header><img src="logo.png" alt="Bjudora">'+nav()+'<div class="tailor">Vi skapar också helt egna designer.<button class="ask" data-ask>Fråga om skräddarsytt ›</button></div></header>'}
 function gallery(){
  document.title='Bjudora · Alla hjärtans dag'
  root.innerHTML=tabs(false)+'<div class="vc">'+Object.entries(items).map(([k,d])=>'<a class="'+k+'" href="#'+k+'"><div class="cover"><small>14 februari 2027</small><strong>'+d.title+'</strong><div class="low">'+d.tease+'<em>Prova kortet ›</em></div></div><div class="pr">'+d.title+'<small>'+d.price+' kr</small></div></a>').join('')+'</div>'+customBox+'<div class="vfoot">Vill du beställa? Skicka designens namn till Bjudora via DM på Instagram eller TikTok.</div>';scrollTo(0,0)}
