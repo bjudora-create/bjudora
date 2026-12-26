@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bjudora – personliga digitala inbjudningar</title>
+    <meta
+      name="description"
+      content="Utforska digitala inbjudningar för bröllop, födelsedagar, student och babyshower. Prova en design och be Bjudora om ett pris via Instagram eller TikTok."
+    />
+    <meta name="theme-color" content="#fcf8f2" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="shop.css" />
+  </head>
+  <body>
+    <div id="root" tabindex="-1"></div>
+    <noscript
+      >Aktivera JavaScript för att prova inbjudningarna eller kontakta
+      <a href="https://www.instagram.com/bjudora/">Bjudora på Instagram</a> eller <a href="https://www.tiktok.com/@bjudoraa">Bjudora på TikTok</a
+      >.</noscript
+    >
+    <dialog id="custom" aria-labelledby="dmhead">
+      <button id="closebox" aria-label="Stäng">×</button>
+      <small>Prisförfrågan via DM</small>
+      <h2 id="dmhead">Fråga om pris</h2>
+      <p>
+        Redigera och kopiera texten. Välj sedan en av profilerna nedan och skicka texten som ett direktmeddelande.
+      </p>
+      <textarea id="dmtext" aria-label="Ditt meddelande" rows="5"></textarea>
+      <button id="copydm">1. Kopiera texten</button>
+      <div id="msgcopy" role="status"></div>
+      <p class="choose">2. Välj var du vill skriva</p>
+      <a class="next" href="https://www.instagram.com/bjudora/" target="_blank" rel="noopener">Instagram @bjudora →</a>
+      <a class="next" href="https://www.tiktok.com/@bjudoraa" target="_blank" rel="noopener">TikTok @bjudoraa →</a>
+      <p class="fine">
+        Inget skickas från den här sidan. Du beställer först när du och Bjudora
+        har kommit överens.
+      </p>
+    </dialog>
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
